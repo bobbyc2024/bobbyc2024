@@ -1,8 +1,8 @@
 # Hi, I'm Bobby 👋
 
-I'm a Senior IT Engineer based in the UK with experience across Microsoft 365, Azure, Okta, Identity & Access Management, automation and IT operations.
+I'm a Senior IT Engineer based in the UK with experience in enterprise IT, cloud technologies, identity and access management, endpoint management, automation, and IT operations.
 
-## 🚀 Currently
+## 🚀 Currently Working On
 
 - Contributing to open source projects
 - Building Python automation tools
