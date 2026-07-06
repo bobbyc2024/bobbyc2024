@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Bobby 👋
 
-<!--
-**bobbyc2024/bobbyc2024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Senior IT Engineer based in the UK with experience across Microsoft 365, Azure, Okta, Identity & Access Management, automation and IT operations.
 
-Here are some ideas to get you started:
+## 🚀 Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Contributing to open source projects
+- Building Python automation tools
+- Learning software engineering best practices
+- Expanding my GitHub portfolio
+
+## 💻 Technologies
+
+### Languages & Scripting
+- Python
+- PowerShell
+- Bash
+- SQL
+
+### Cloud & Productivity
+- Microsoft 365
+- Azure
+- Google Workspace
+- GAM
+
+### Identity & Access Management
+- Okta
+- OneLogin
+- SSO
+- MFA
+- SCIM Provisioning
+
+### Endpoint Management
+- Jamf
+- Kandji
+- Microsoft Intune
+
+### Infrastructure & Networking
+- Cloudflare
+
+### Tools
+- Git & GitHub
